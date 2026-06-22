@@ -1,0 +1,161 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:url("delhi-high-speed-metro-rail-600w-2638198001.webp") center/cover no-repeat;
+    padding:20px;
+}
+
+.container{
+    width:1000px;
+    background:rgba(255, 255, 255, 0.15);
+    border:1px solid rgba(255,255,255,0.2);
+    border-radius:25px;
+    padding:35px;
+    box-shadow:0 8px 40px rgba(0,0,0,0.3);
+    
+}
+
+.header{
+    text-align:center;
+    color:white;
+    margin-bottom:30px;
+}
+
+.header h1{
+    font-size:42px;
+    letter-spacing:2px;
+}
+
+.header p{
+    margin-top:10px;
+    opacity:0.5;
+}
+
+.metro-card{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:20px;
+}
+
+.input-group{
+    display:flex;
+    flex-direction:column;
+}
+
+label{
+    color:rgb(0, 0, 0);
+    margin-bottom:10px;
+    font-size:17px;
+    font-weight:600;
+}
+
+select{
+    padding:15px;
+    border:none;
+    border-radius:12px;
+    font-size:16px;
+    background:rgba(255,255,255,0.9);
+}
+
+button{
+    grid-column:1/3;
+    padding:16px;
+    border:none;
+    border-radius:12px;
+    font-size:18px;
+    font-weight:bold;
+    color:white;
+    background:linear-gradient(45deg,#ff512f,#dd2476);
+    cursor:pointer;
+    transition:.4s;
+}
+
+button:hover{
+    transform:translateY(-5px);
+    box-shadow:0 10px 25px rgba(221,36,118,.4);
+}
+
+.stats{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:15px;
+    margin-top:30px;
+}
+
+.stat-card{
+    background:rgba(255,255,255,0.2);
+    color:white;
+    text-align:center;
+    padding:20px;
+    border-radius:15px;
+    backdrop-filter:blur(10px);
+    transition:.3s;
+}
+
+.stat-card:hover{
+    transform:scale(1.05);
+}
+
+.stat-card i{
+    font-size:35px;
+    margin-bottom:10px;
+}
+
+.stat-card h3{
+    font-size:18px;
+}
+
+#output{
+    margin-top:30px;
+}
+
+.result-box{
+    background:white;
+    border-radius:20px;
+    padding:25px;
+}
+
+.station{
+    background:linear-gradient(45deg,#2193b0,#6dd5ed);
+    color:white;
+    padding:14px;
+    border-radius:10px;
+    text-align:center;
+    margin-bottom:10px;
+    font-weight:600;
+}
+
+.arrow{
+    text-align:center;
+    font-size:24px;
+    color:#2193b0;
+    margin-bottom:10px;
+}
+
+@media(max-width:768px){
+
+    .metro-card{
+        grid-template-columns:1fr;
+    }
+
+    button{
+        grid-column:1;
+    }
+
+    .stats{
+        grid-template-columns:1fr 1fr;
+    }
+
+    .header h1{
+        font-size:28px;
+    }
+}
